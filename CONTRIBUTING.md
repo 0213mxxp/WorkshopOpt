@@ -8,7 +8,7 @@ Use Python 3.11 or newer. From the repository root, create an isolated environme
 python -m venv .venv
 ~~~
 
-On Windows, activate it with `.venv\\Scripts\\Activate.ps1`. On macOS or Linux, use `source .venv/bin/activate`.
+On Windows, activate it with `.\.venv\Scripts\Activate.ps1`. On macOS or Linux, use `source .venv/bin/activate`.
 
 ~~~bash
 python -m pip install -e ".[dev]"

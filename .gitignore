@@ -15,3 +15,6 @@ outputs/ui/video/
 
 # Complete experiment records are committed in their validated archives.
 outputs/**/runs/
+outputs/**/.runs-*.zip
+docs/source-review/
+docs/superpowers/

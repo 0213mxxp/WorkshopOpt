@@ -43,6 +43,11 @@ def test_repack_preserves_existing_run_archives_without_raw_folders(tmp_path,mon
     monkeypatch.setattr(script,"ROOT",tmp_path)
     (tmp_path/'.streamlit/secrets.toml').write_text('private', encoding='utf-8')
     (tmp_path/'WorkshopOpt.html').write_text('offline demo', encoding='utf-8')
+    excluded = ['docs/source-review/audit.md', 'docs/superpowers/plan.md',
+                'outputs/benchmark/.runs-partial.zip', 'outputs/ui/browser-profile/Preferences']
+    for name in excluded:
+        (tmp_path/name).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path/name).write_text('local only', encoding='utf-8')
     script.main()
     old = (tmp_path/'dist/WorkshopOpt-project.zip').read_bytes()
     script.main(versioned=True)
@@ -52,6 +57,7 @@ def test_repack_preserves_existing_run_archives_without_raw_folders(tmp_path,mon
         assert z.read('WorkshopOpt.html') == b'offline demo'
         assert 'CONTRIBUTING.md' in z.namelist()
         assert '.github/workflows/ci.yml' in z.namelist()
+        assert set(excluded).isdisjoint(z.namelist())
     for name in ("benchmark","sensitivity","ablation"):
         assert (tmp_path/"outputs"/name/"runs.zip").read_bytes()==content
     with zipfile.ZipFile(tmp_path/"dist/WorkshopOpt-project.zip") as delivered:

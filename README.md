@@ -1,18 +1,18 @@
 # WorkshopOpt · 车间布局与物流路径优化
 
-**0.5.0**　[离线交互演示](WorkshopOpt.html) · [联合搜索与扩容](docs/release-0.5.0.md) · [图割下界](docs/release-0.4.0.md) · [简历与面试](docs/resume.md) · [验收记录](docs/validation.md)
+[**在线交互演示**](https://0213mxxp.github.io/WorkshopOpt/) · [下载 v0.5.0](https://github.com/0213mxxp/WorkshopOpt/releases/tag/v0.5.0) · [联合搜索与扩容](docs/release-0.5.0.md) · [图割下界](docs/release-0.4.0.md) · [验收记录](docs/validation.md)
 
-English documentation is available in [CONTRIBUTING.md](CONTRIBUTING.md). The project and its bundled scenarios are an educational simulation, not a production planning service.
+[![Python checks](https://github.com/0213mxxp/WorkshopOpt/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/0213mxxp/WorkshopOpt/actions/workflows/ci.yml)
+
+WorkshopOpt compares facility layouts and routing strategies on synthetic workshop networks. [Run the demo](https://0213mxxp.github.io/WorkshopOpt/) or follow the [development guide](CONTRIBUTING.md) to reproduce the results.
 
 **订单增加后，改路线能解决多少问题？** 在 180 组配对仿真中，117 组原先超载。保持设备不动，逐组比较改路前后，总超额量降幅中位数为 **42.9%**，需求加权距离增幅中位数为 **10.8%**。27 组满足容量。其余 90 组在原容量下无可行路线，图割下界判定了 87 组，联合搜索判定了最后 3 组。
 
 **每条通道增加多少容量才够？** 对最后 3 组 6 台设备的仿真，保持布局与订单不变，假设所有通道增加同一整数容量。最小可行增量分别为每条通道每小时 **5、7、11 次**。[复核记录](outputs/joint/summary.csv) 单独保存，扩容效果不计入上述改路指标。
 
-双击根目录的 `WorkshopOpt.html` 可离线切换 12 台设备的四种方案、点选通道查看负载。下半页可切换三组 6 台设备的场景，拖动扩容滑块并展开可行路线。
+**一分钟体验**　打开在线演示，切换方案 01 和 02，观察固定布局下改路如何把总超额量从 156 降到 90 次/h。再选择种子 1008，把每条通道的扩容量从 6 调到 7，查看满足容量的路线。
 
-一个可以本地运行、导入数据、比较算法、选择 Pareto 方案并导出复现实验的 Python 项目。
-
-**内置数据为仿真数据。** 原数学建模材料主题为定位与路径优化；本系统是相关组合优化经验的车间应用扩展，不能表述为原竞赛的车间成果或真实工厂部署。
+离线体验可下载 [WorkshopOpt.html](https://github.com/0213mxxp/WorkshopOpt/releases/download/v0.5.0/WorkshopOpt.html) 并双击打开。在线和离线演示展示已保存的仿真结果。导入数据、运行优化算法和导出新方案需要启动本地工作台。
 
 ![四方案交互演示](outputs/ui/15-showcase.png)
 
@@ -147,6 +147,7 @@ outputs/exact/                小规模精确参考
 outputs/analysis/             可独立验证的瓶颈/压力分析与图表
 outputs/performance/          同一评价输出下的缓存测量
 outputs/reroute/              四方案对照、180 组配对记录和重放包
+outputs/joint/                三组联合搜索记录与最小统一扩容量
 outputs/ui/                   实际界面截图、验收记录与重规划录像
 docs/                         技术文档与复试材料
 ~~~
@@ -156,7 +157,7 @@ docs/                         技术文档与复试材料
 - [数学模型](docs/model.md)、[算法设计](docs/algorithms.md)、[系统架构](docs/architecture.md)、[瓶颈与压力分析](docs/explainability.md)
 - [数据格式](docs/data-format.md)、[实验结果](docs/experiments.md)、[验收记录](docs/validation.md)、[0.1.1 检查与修复](docs/hardening-0.1.1.md)
 - [3～5 分钟演示讲稿](docs/demo-script.md)、[简历与掌握清单](docs/resume.md)
-- [原始材料核查](docs/source-review/material-audit.md)
+- [开发与贡献指南](CONTRIBUTING.md) · [工作台操作录像](outputs/ui/demo.mp4)
 - [重规划无声录像](outputs/ui/replanning-demo.mp4) · [配对散点图](outputs/ui/14-paired.png) · [网页重路由](outputs/ui/13-reroute.png)
 
 ## 验证

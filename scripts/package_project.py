@@ -25,13 +25,11 @@ def main(*, versioned=False):
     dest.mkdir(exist_ok=True)
     suffix = f"-{__version__}" if versioned else ""
     archive = dest/f"WorkshopOpt-project{suffix}.zip"
-    entries = [ROOT/name for name in ("app.py","README.md","CONTRIBUTING.md","DESIGN.md","pyproject.toml","requirements-tested.txt",".gitignore",".gitattributes","启动项目.bat") if (ROOT/name).is_file()]
-    workflow_dir = ROOT/".github/workflows"
-    if workflow_dir.is_dir():
-        entries.extend(sorted(workflow_dir.glob("*.yml")))
-        entries.extend(sorted(workflow_dir.glob("*.yaml")))
-    if (ROOT / 'WorkshopOpt.html').exists():
-        entries.append(ROOT / 'WorkshopOpt.html')
+    entries = [ROOT/name for name in (
+        "app.py", "README.md", "CONTRIBUTING.md", "DESIGN.md", "pyproject.toml",
+        "requirements-tested.txt", ".gitignore", ".gitattributes", "启动项目.bat",
+        "WorkshopOpt.html", ".github/workflows/ci.yml",
+    )]
     for directory in ("src","tests","configs","data","scripts","docs","outputs",".streamlit"):
         for file in sorted((ROOT/directory).rglob("*")):
             if not file.is_file():
@@ -43,7 +41,7 @@ def main(*, versioned=False):
                 continue
             if directory == ".streamlit" and file.name != "config.toml":
                 continue
-            if directory=="docs" and (file.name.endswith("-extracted.md") or file.name=="paper-page-01.png"):
+            if directory == "outputs" and ("browser-profile" in relative.parts or file.match(".runs-*.zip")):
                 continue
             entries.append(file)
     temporary=dest/(".project-"+uuid.uuid4().hex+".zip")
