@@ -1,0 +1,26 @@
+{
+  "synthetic-12-bottleneck": [
+    1.3087286527514232,
+    1.1
+  ],
+  "synthetic-12-normal": [
+    1.1,
+    1.1
+  ],
+  "synthetic-20-bottleneck": [
+    1.1,
+    1.1
+  ],
+  "synthetic-20-normal": [
+    1.1,
+    1.1
+  ],
+  "synthetic-6-bottleneck": [
+    1.3086816720257237,
+    1.1
+  ],
+  "synthetic-6-normal": [
+    1.1035369774919614,
+    1.1
+  ]
+}

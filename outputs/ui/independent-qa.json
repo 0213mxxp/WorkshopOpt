@@ -1,0 +1,23 @@
+{
+  "page_errors": [],
+  "horizontal_overflow_mobile": false,
+  "downloaded_bundle": true,
+  "analysis_downloaded": true,
+  "analysis_projection_checked": true,
+  "scenario_multiplier_reset": true,
+  "custom_zero_network_verified": true,
+  "invalid_upload_recovered": true,
+  "scenario_result_reset": true,
+  "version": "0.3.0",
+  "engine_sha256": "911e2327b506fa9671d8613fed2256ffd489f13f1d17e006819ccd2ba80a4ef9",
+  "server_software": {
+    "python": "3.11.5",
+    "workshop-opt": "0.3.0",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "streamlit": "1.67.0",
+    "plotly": "7.1.0"
+  },
+  "recording_included": false
+}

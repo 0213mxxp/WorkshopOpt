@@ -1,0 +1,4 @@
+﻿seed,machines,report,local_excess,original_status,path_steps,trials,minimum,reason,feasible_at,infeasible_through
+1003,6,synthetic-6-bottleneck-1003.json,12.0,proven_infeasible,5994,34,5,minimum,5,4
+1008,6,synthetic-6-bottleneck-1008.json,21.0,proven_infeasible,5272,24,7,minimum,7,6
+1014,6,synthetic-6-bottleneck-1014.json,39.0,proven_infeasible,6138,129,11,minimum,11,10

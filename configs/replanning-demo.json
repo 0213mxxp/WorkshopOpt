@@ -1,0 +1,15 @@
+{
+  "flows": [
+    {
+      "source": "M07",
+      "target": "M08",
+      "demand": 40
+    }
+  ],
+  "capacities": [],
+  "closed_edges": [],
+  "locked_machines": [
+    "M01"
+  ],
+  "max_moves": 2
+}

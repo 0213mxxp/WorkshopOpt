@@ -1,0 +1,117 @@
+{
+  "reports": [
+    {
+      "figure": "outputs/ablation/figures/routing-ablation.qa.json",
+      "verdict": "PASS",
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      }
+    },
+    {
+      "figure": "outputs/analysis/figures/bottleneck-comparison.qa.json",
+      "verdict": "PASS",
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      }
+    },
+    {
+      "figure": "outputs/analysis/figures/fixed-route-pressure.qa.json",
+      "verdict": "PASS",
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      }
+    },
+    {
+      "figure": "outputs/benchmark/figures/algorithm-comparison.qa.json",
+      "verdict": "PASS",
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      }
+    },
+    {
+      "figure": "outputs/benchmark/figures/convergence.qa.json",
+      "verdict": "PASS",
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      }
+    },
+    {
+      "figure": "outputs/benchmark/figures/layout-after.qa.json",
+      "verdict": "PASS",
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 12,
+        "contained_image_overlays": 0
+      }
+    },
+    {
+      "figure": "outputs/benchmark/figures/layout-before.qa.json",
+      "verdict": "PASS",
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 12,
+        "contained_image_overlays": 0
+      }
+    },
+    {
+      "figure": "outputs/benchmark/figures/pareto-example.qa.json",
+      "verdict": "PASS",
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      }
+    },
+    {
+      "figure": "outputs/exact/figures/exact-reference.qa.json",
+      "verdict": "PASS",
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      }
+    },
+    {
+      "figure": "outputs/sensitivity/figures/sensitivity-ga.qa.json",
+      "verdict": "PASS",
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      }
+    },
+    {
+      "figure": "outputs/sensitivity/figures/sensitivity-nsga2.qa.json",
+      "verdict": "PASS",
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      }
+    }
+  ],
+  "single_panel_alignment": "not applicable; each export has one data panel, optional colorbar",
+  "intentional_overlays": "Machine labels are contained inside equipment/slot rectangles in the layout figures.",
+  "passed": true
+}

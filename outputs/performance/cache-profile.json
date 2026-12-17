@@ -1,0 +1,57 @@
+{
+  "engine_sha256": "911e2327b506fa9671d8613fed2256ffd489f13f1d17e006819ccd2ba80a4ef9",
+  "software": {
+    "python": "3.11.5",
+    "workshop-opt": "0.2.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "matplotlib": "3.10.8",
+    "streamlit": "1.58.0",
+    "plotly": "7.1.0"
+  },
+  "scenario": "synthetic dense six-machine, 30 directed demands",
+  "measurement": "tracemalloc Python allocations in separate processes; not process RSS",
+  "timing_note": "Single-run elapsed times are descriptive, not a controlled algorithm speed ranking.",
+  "records": {
+    "uncapped": {
+      "evaluations": 600,
+      "cache_size": null,
+      "cache_entries": 600,
+      "current_bytes": 8146982,
+      "peak_bytes": 8223720,
+      "elapsed_s": 6.9867382000011276,
+      "checksum": [
+        5179860.0,
+        59871.419143510655
+      ],
+      "full_evaluation_sha256": "f39103d51e7fe0aae99713020b3178b8e6b86dc64a274a1012579fadc45f51ad"
+    },
+    "bounded": {
+      "evaluations": 600,
+      "cache_size": 256,
+      "cache_entries": 256,
+      "current_bytes": 4966614,
+      "peak_bytes": 5044784,
+      "elapsed_s": 6.2272061000003305,
+      "checksum": [
+        5179860.0,
+        59871.419143510655
+      ],
+      "full_evaluation_sha256": "f39103d51e7fe0aae99713020b3178b8e6b86dc64a274a1012579fadc45f51ad"
+    },
+    "disabled": {
+      "evaluations": 600,
+      "cache_size": 0,
+      "cache_entries": 0,
+      "current_bytes": 2145606,
+      "peak_bytes": 2223912,
+      "elapsed_s": 6.971601199998986,
+      "checksum": [
+        5179860.0,
+        59871.419143510655
+      ],
+      "full_evaluation_sha256": "f39103d51e7fe0aae99713020b3178b8e6b86dc64a274a1012579fadc45f51ad"
+    }
+  },
+  "all_evaluations_identical": true
+}

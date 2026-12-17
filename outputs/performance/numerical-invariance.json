@@ -1,0 +1,16 @@
+{
+  "before_versions": [
+    "0.1.1"
+  ],
+  "after_versions": [
+    "0.2.0"
+  ],
+  "runs_compared": 303,
+  "history_records_compared": 290518,
+  "ignored_fields": [
+    "elapsed_s"
+  ],
+  "exact_references_identical": true,
+  "failures": [],
+  "all_numerical_results_identical": true
+}

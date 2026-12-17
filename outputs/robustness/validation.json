@@ -1,0 +1,9 @@
+{
+  "valid": true,
+  "nominal_runs": 96,
+  "perturbation_evaluations": 1920,
+  "paired_shocks": true,
+  "development_seeds_disjoint": true,
+  "engine_sha256": "911e2327b506fa9671d8613fed2256ffd489f13f1d17e006819ccd2ba80a4ef9",
+  "robustness_source_sha256": "942f1d5e548e2f2d4224c1be59222b853dc21df4198ebfb7e56171dc3c3b75ad"
+}

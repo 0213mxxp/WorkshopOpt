@@ -1,0 +1,33 @@
+{
+  "config": {
+    "generation_seeds": [
+      101,
+      202,
+      303
+    ],
+    "development_seeds": [
+      42
+    ],
+    "sizes": [
+      6,
+      12
+    ],
+    "solver_seeds": [
+      7,
+      19
+    ],
+    "budget": 300,
+    "samples": 20,
+    "fraction": 0.2,
+    "shock_seed": 7301
+  },
+  "engine_sha256": "911e2327b506fa9671d8613fed2256ffd489f13f1d17e006819ccd2ba80a4ef9",
+  "robustness_source_sha256": "942f1d5e548e2f2d4224c1be59222b853dc21df4198ebfb7e56171dc3c3b75ad",
+  "assumptions": [
+    "New synthetic generation seeds are disjoint from the declared development seeds; no real-factory validation is implied.",
+    "Each nominal representative keeps its machine assignment and alpha; paths are deterministically rerouted for every perturbed input, without reoptimization.",
+    "Each directed demand receives an independent uniform factor in [1-fraction,1+fraction]; the same instance/sample uses identical factors for all methods.",
+    "Scores use the perturbed input initial-layout scales and weight 0.5; compare within input before descriptive aggregation.",
+    "Solver repetitions and paired shocks are correlated; counts and quantiles are descriptive, not independent samples or significance tests."
+  ]
+}

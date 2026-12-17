@@ -1,0 +1,22 @@
+{
+  "generation_seeds": [
+    101,
+    202,
+    303
+  ],
+  "development_seeds": [
+    42
+  ],
+  "sizes": [
+    6,
+    12
+  ],
+  "solver_seeds": [
+    7,
+    19
+  ],
+  "budget": 300,
+  "samples": 20,
+  "fraction": 0.2,
+  "shock_seed": 7301
+}

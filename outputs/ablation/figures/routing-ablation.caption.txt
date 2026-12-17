@@ -1,0 +1,1 @@
+Paired seeds 0-9, 12-machine synthetic bottleneck scenario, NSGA-II, 1000 evaluations each. Boxes: median, quartiles, 1.5 IQR whiskers; lines connect same seeds. No significance test claimed. Source: ../raw.csv.

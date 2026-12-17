@@ -1,0 +1,1 @@
+Synthetic scenarios. SA/GA/NSGA-II: 10 fixed seeds, 1000 objective evaluations, w=0.5. Bars: mean; error bars: sample SD across seeds. Baseline/greedy are deterministic single runs. Source: ../raw.csv. Runtime measured during parallel runs is not a controlled speed benchmark.

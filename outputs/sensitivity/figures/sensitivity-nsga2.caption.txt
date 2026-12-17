@@ -1,0 +1,1 @@
+12-machine synthetic bottleneck scenario; five seeds per cell, fixed 1000-evaluation budget. Cell shows mean scalar objective; cross-seed SD remains in summary.csv. Heatmap is parameter sensitivity, not statistical significance. Source: ../raw.csv.

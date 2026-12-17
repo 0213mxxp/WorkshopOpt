@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "bundles": {
+    "run": {
+      "scenario": "synthetic-12-bottleneck",
+      "verified_solutions": 5,
+      "input_sha256": "0abec396685a6bbb6587e7aab1e17d6e5ba8af67cd6132cec2ddb65dad8805ce",
+      "engine_matches": true,
+      "valid": true
+    },
+    "analysis": {
+      "valid": true,
+      "scenario": "synthetic-12-bottleneck",
+      "channels": 59,
+      "routes": 20,
+      "mode": "fixed_routes_not_reoptimized",
+      "engine_matches": true,
+      "analysis_source_matches": true
+    },
+    "plan": {
+      "valid": true,
+      "engine_matches": true,
+      "planning_source_matches": true,
+      "history_recomputed": 500,
+      "moved_machines": 2,
+      "max_moves": 2,
+      "source_sha256": "0abec396685a6bbb6587e7aab1e17d6e5ba8af67cd6132cec2ddb65dad8805ce",
+      "changed_sha256": "8c641ada2e8755e429c55142b9d315bfb29e965f023eae8ea2259910c911be75"
+    },
+    "plan-zero": {
+      "valid": true,
+      "engine_matches": true,
+      "planning_source_matches": true,
+      "history_recomputed": 500,
+      "moved_machines": 0,
+      "max_moves": 0,
+      "source_sha256": "0abec396685a6bbb6587e7aab1e17d6e5ba8af67cd6132cec2ddb65dad8805ce",
+      "changed_sha256": "8c641ada2e8755e429c55142b9d315bfb29e965f023eae8ea2259910c911be75"
+    },
+    "plan-network": {
+      "valid": true,
+      "engine_matches": true,
+      "planning_source_matches": true,
+      "history_recomputed": 500,
+      "moved_machines": 0,
+      "max_moves": 0,
+      "source_sha256": "0abec396685a6bbb6587e7aab1e17d6e5ba8af67cd6132cec2ddb65dad8805ce",
+      "changed_sha256": "3578afabe0a201b690ab23e7fa453ca4e9297270c4d67dfad43929a583a533c3"
+    }
+  }
+}

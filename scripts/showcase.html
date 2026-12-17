@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WorkshopOpt · 车间布局与物流路径优化</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#142e36;font:15px/1.65 'Segoe UI','Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums}main{max-width:1130px;margin:auto;padding:24px 30px}header,.row,.leg{display:flex;justify-content:space-between;align-items:center;gap:12px}header{border-bottom:1px solid #cddbd9;padding-bottom:13px;color:#436067;font-size:13px}header b{font-size:21px;letter-spacing:-.7px;color:#122e39}em{font-style:normal;color:#087e76}h1{font-size:clamp(26px,3.1vw,39px);letter-spacing:-1px;line-height:1.25;margin:25px 0 8px}h2{font-size:18px;margin:0}p{margin:6px 0;color:#4b6269}small,.leg,footer{color:#536c71;font-size:13px}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:22px 0 12px}button{border:1px solid #cad7d5;background:white;font:inherit;color:inherit;border-radius:8px;cursor:pointer;padding:11px 4px}button:hover{border-color:#087e76}button[aria-pressed=true]{background:#103d47;color:white;border-color:#103d47}button span{font:12px monospace;opacity:.7;margin-right:7px}.grid{display:grid;grid-template-columns:1.2fr 1fr;gap:14px}section,article{background:white;border:1px solid #dce4e2;border-radius:14px;padding:22px 24px;min-width:0}.leg{justify-content:center;flex-wrap:wrap;gap:6px 16px}.leg i{display:inline-block;width:14px;height:5px;border-radius:3px;margin:0 6px 2px 0}svg{display:block;width:100%;max-height:363px;margin:10px auto}svg text{pointer-events:none}svg path:hover{stroke:#11435420}#detail{text-align:center;display:block;min-height:22px;margin-top:6px;color:#305c64}#score{font-size:48px;font-weight:650;line-height:1.26;letter-spacing:-1px}#score small{letter-spacing:0;margin-left:8px;font-weight:400}.bar{background:#e8eeec;height:10px;position:relative;border-radius:5px;margin:12px 0 8px}.bar div{background:#0f887c;border-radius:5px;height:100%}.bar i{position:absolute;top:-4px;height:18px;width:3px;background:#142e36}.kpis{display:grid;grid-template-columns:repeat(3,1fr);margin:20px 0;gap:6px}.kpis b{display:block;font-size:23px;line-height:1.4}.note{padding:15px 17px;border-radius:10px;background:#edf5f2;font-size:14px}.note strong{color:#066a63}.note p{margin-bottom:0}article{margin-top:14px}.numbers{font-size:clamp(20px,2.6vw,29px);font-weight:650;color:#08766f;line-height:1.25}.results{display:grid;grid-template-columns:1.45fr 1fr 1fr;gap:16px;align-items:center;margin-bottom:14px}footer{margin:16px 0}#layout{color:#08766f;font-weight:600}#choice{font-weight:600}a{color:inherit}#delta{color:#08766f} @media(max-width:840px){main{padding:16px}.grid{grid-template-columns:1fr}nav{grid-template-columns:1fr 1fr}section,article{padding:16px}.results{grid-template-columns:1fr 1fr}.results h2{grid-column:1/-1}.kpis b{font-size:20px}button{font-size:14px}header{font-size:11px}.leg{font-size:12px;gap:5px 10px}#score{font-size:40px}p{font-size:14px}}@media print{main{padding:0}.grid{grid-template-columns:1fr 1fr}body{background:white}section,article{break-inside:avoid}*{print-color-adjust:exact}}
+header b,h1,#score{letter-spacing:0}h1{font-size:34px}.numbers{font-size:27px}
+#joint{margin-top:24px;border-top:2px solid #184c54;padding:20px 0}
+#joint select{font:inherit;background:white;color:inherit;padding:7px;border:1px solid #b9cac6;border-radius:5px}
+#joint input{width:100%;accent-color:#08766f;margin:16px 0 6px}
+.joint-body{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin:20px 0}
+#outcome{font-weight:600;color:#08766f}#outcome[data-ok=false]{color:#a04828}
+.loadrow{display:grid;grid-template-columns:56px 1fr 85px;align-items:center;margin-bottom:7px;gap:10px}
+.loadrow meter{width:100%;height:20px}.loadrow span:last-child{text-align:right}
+details{border-top:1px solid #cadad7;padding-top:12px}summary{cursor:pointer}
+#routes{font-size:14px;overflow-wrap:anywhere}#routes p{border-bottom:1px solid #d9e3e0;padding:8px 0}
+@media(max-width:840px){.joint-body{grid-template-columns:1fr;gap:15px}#joint .row{flex-wrap:wrap}h1{font-size:26px}.numbers{font-size:21px}}
+</style></head><body><main>
+<header><b>Workshop<em>Opt</em></b><span>运筹优化研究　 /　仿真案例　 0.5.0</span></header>
+<h1>一项需求翻倍，改路能缓解多少超载？</h1>
+<p>12 台设备，59 条双向共享通道。M07 → M08 的需求从 20 增至 40 次/小时，锁定 M01，最多搬迁两台设备。</p>
+<nav aria-label="切换方案"><button><span>01</span>原布局 · 原路由</button><button><span>02</span>原布局 · 改路</button><button><span>03</span>搬两台 · 原路由</button><button><span>04</span>搬两台 · 改路</button></nav>
+<div class="grid"><section><div class="row"><h2>车间通道负载</h2><small id="layout"></small></div>
+<svg viewBox="-15 -16 510 392" role="img" aria-label="按实际工位和通道坐标绘制的负载图"></svg>
+<div class="leg"><span><i style="background:#d6e1e1"></i>未使用</span><span><i style="background:#299a90"></i>容量内</span><span><i style="background:#df902a"></i>超载至 150%</span><span><i style="background:#c4543e"></i>超过 150%</span></div><small id="detail"></small></section>
+<section aria-live="polite"><div class="row"><h2>总超额任务量</h2><small id="choice"></small></div>
+<div class="row"><div id="score"></div><b id="delta"></b></div><div class="bar"><div id="fill"></div><i id="mark"></i></div>
+<small id="floor"></small><div class="kpis"><div><small>加权距离</small><b id="distance"></b></div><div><small>峰值利用率</small><b id="peak"></b></div><div><small>超载通道</small><b id="count"></b></div></div>
+<div class="note"><strong id="verdict"></strong><p id="cuts"></p><p id="cost"></p></div>
+<p><small>总超额量按每条通道分别累计。同一任务可经过多条通道，因此该数值不能换算成积压订单数。</small></p></section></div>
+<article><div class="results"><h2>换一批场景，效果如何？</h2><div><small>总超额量变化中位数</small><div class="numbers" id="drop"></div></div><div><small>加权距离变化中位数</small><div class="numbers" id="rise"></div></div></div><p id="study"></p><small>生成种子 1001–1030，6 / 12 / 20 台设备，普通与瓶颈两种容量。每组固定初始布局和需求，允许最多 100 次寻路。仅统计初始超载组的逐组相对变化。</small></article>
+<div id="joint">
+<div class="row"><h2>联合复核 · 每条通道至少要增加多少容量？</h2>
+<label>6 台设备　<select id="seed" aria-label="复核场景"></select></label></div>
+<p>固定设备与订单，所有通道按相同整数扩容。每项任务只走一条路径，双向共享容量。</p>
+<div class="joint-body">
+<div><div class="row"><label for="add">每条通道增加量</label><b id="amount"></b></div>
+<input id="add" type="range" min="0" max="16" step="1">
+<div class="row"><small>0</small><small id="threshold"></small><small>16 次/h</small></div>
+<p id="outcome" aria-live="polite"></p><small id="proof"></small></div>
+<div><b>门槛方案中利用率最高的 4 条通道</b><p id="loads"></p>
+<small>负载 / 当前容量（次/h）。下调容量时仍沿用门槛方案的路径。</small></div>
+</div>
+<details><summary>门槛处的可行路线</summary><div id="routes"></div></details>
+</div>
+<footer>Python　·　NSGA-II 受限布局搜索　·　Dijkstra 整项任务改路　·　图割下界　 |　离线回放，全部来自仿真实验。指标不代表工厂等待时间或产能。</footer>
+</main><script>
+const data=/*STUDY*/null;
+const $=id=>document.getElementById(id), svg=document.querySelector('svg'), buttons=[...document.querySelectorAll('button')];
+const {scenario:s,cases,paired:p}=data, base=cases[0], nodes=Object.fromEntries(s.nodes.map(n=>[n.id,[12*n.x,360-12*n.y]]));
+function draw(tag,attrs,txt=''){
+  const item=document.createElementNS('http://www.w3.org/2000/svg',tag);
+  for(const [key,value] of Object.entries(attrs)) item.setAttribute(key,value);
+  item.textContent=txt;svg.appendChild(item);return item;
+}
+function change(n,d){const v=100*(n/d-1);return (v>0?'+':'')+v.toFixed(1)+'%'}
+function select(index){
+  const r=cases[index], bound=r.bound.excess_floor;
+  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===index));
+  svg.replaceChildren();
+  const moved=r.order.filter((m,i)=>m!==base.order[i]);
+  $('layout').textContent=moved.length?'调换 '+moved.join(' 与 '):'保持原布局';
+  const tip='点选通道，查看双向负载与容量';$('detail').textContent=tip;
+  s.edges.forEach((e,i)=>{
+    const [x1,y1]=nodes[e.source], [x2,y2]=nodes[e.target], load=r.loads[i], u=load/e.capacity;
+    const line=draw('line',{x1,y1,x2,y2,stroke:u>1.5?'#c4543e':u>1?'#df902a':u?'#299a90':'#d6e1e1','stroke-width':u>1?6:u?4:2,'stroke-linecap':'round',cursor:'pointer'});
+    const hit=draw('path',{d:'M'+x1+' '+y1+' L'+x2+' '+y2,stroke:'transparent','stroke-width':16,cursor:'pointer'});
+    hit.onpointerenter=hit.onclick=()=>{$('detail').textContent=e.id+'　负载 '+load+' / 容量 '+e.capacity+' 次/h　利用率 '+(u*100).toFixed(1)+'%'};
+  });
+  s.slots.forEach((slot,i)=>{
+    const x=slot.x*12,y=360-(slot.y+slot.height)*12,m=r.order[i],changed=m!==base.order[i];
+    draw('rect',{x,y,width:slot.width*12,height:slot.height*12,rx:7,fill:changed?'#174d56':'#edf3f2',stroke:changed?'#174d56':'#c4d8d6'});
+    draw('text',{x:x+36,y:y+42,'text-anchor':'middle','font-size':17,'font-weight':600,fill:changed?'white':'#254b52'},m);
+  });
+  $('choice').textContent='方案 0'+(index+1);$('score').textContent=r.excess;
+  const unit=document.createElement('small');unit.textContent='次/h';$('score').appendChild(unit);
+  $('delta').textContent=index?'较方案 01 '+change(r.excess,base.excess):'对照基准';
+  $('fill').style.width=100*r.excess/base.excess+'%';$('mark').style.left=100*bound/base.excess+'%';
+  $('floor').textContent='竖线标记该布局的下界 '+bound+' 次/h，当前高出 '+(r.excess-bound)+' 次/h';
+  $('distance').textContent=r.distance.toLocaleString('en-US');$('peak').textContent=(r.peak*100).toFixed(1)+'%';$('count').textContent=r.count+' 条';
+  $('verdict').textContent=r.excess===bound?'已达到总超额量下界，仍有超载':'仅靠改路无法消除全部超载';
+  $('cuts').textContent='两组互不共用通道的分界，每小时至少超出 '+r.bound.disjoint_witnesses.map(c=>'('+c.demand+' − '+c.capacity+')').join(' + ')+' = '+bound+' 次。该下界只适用于当前布局的总超额量。';
+  $('cost').textContent='相对方案 01，加权距离变化 '+change(r.distance,base.distance)+'，超载通道数从 '+base.count+' 条变为 '+r.count+' 条。';
+}
+buttons.forEach((b,i)=>b.onclick=()=>select(i));select(3);
+$('drop').textContent=p.median_excess_change_pct.toFixed(1)+'%';$('rise').textContent='+'+p.median_distance_change_pct.toFixed(1)+'%';
+$('study').textContent=p.pairs+' 组配对仿真中，'+p.initially_overloaded+' 组原先超载。改路后 '+p.repaired+' 组满足容量。其余 '+(p.proven_infeasible+data.joint.length)+' 组在原容量下无解，其中图割下界判定 '+p.proven_infeasible+' 组，联合搜索判定 '+data.joint.length+' 组。';
+for(const r of data.joint) $('seed').add(new Option('种子 '+r.seed,r.seed));
+function refresh(){
+  const r=data.joint[$('seed').selectedIndex], k=Number($('add').value), ok=k>=r.minimum;
+  $('amount').textContent='+'+k+' 次/h';
+  $('threshold').textContent='最小可行增量 +'+r.minimum;
+  $('outcome').dataset.ok=ok;
+  $('outcome').textContent=ok?'存在可行路线，当前增量比下限多 '+(k-r.minimum)+' 次/h。':'无可行路线，每条通道还需增加 '+(r.minimum-k)+' 次/h。';
+  $('proof').textContent='原容量下检查了 '+r.trials+' 次分配。联合搜索排除了 +'+(r.minimum-1)+'，在 +'+r.minimum+' 找到完整路线。其余增量由容量单调性推断。';
+  const loads=r.edges.map((e,i)=>({id:e.id,load:r.loads[i],cap:e.capacity+k}));
+  loads.sort((a,b)=>b.load/b.cap-a.load/a.cap);
+  $('loads').replaceChildren();
+  for(const e of loads.slice(0,4)){
+    const row=document.createElement('span'), bar=document.createElement('meter');
+    row.className='loadrow';bar.min=0;bar.max=Math.max(e.load,e.cap);bar.value=e.load;
+    bar.optimum=0;bar.high=e.cap;bar.setAttribute('aria-label',e.id);
+    const value=document.createElement('span');value.textContent=e.load+' / '+e.cap;
+    if(e.load>e.cap) value.style.color='#a04828';
+    row.append(e.id,bar,value);$('loads').appendChild(row);
+  }
+}
+function choose(){
+  const r=data.joint[$('seed').selectedIndex];
+  $('add').value=r.minimum;
+  $('routes').replaceChildren();
+  for(const route of r.routes){
+    const line=document.createElement('p');
+    line.textContent=route.source+' → '+route.target+'　'+route.demand+' 次/h　'+route.edges.join(' → ');
+    $('routes').appendChild(line);
+  }
+  refresh();
+}
+$('seed').onchange=choose;$('add').oninput=refresh;choose();
+</script></body></html>

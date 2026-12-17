@@ -1,0 +1,4 @@
+﻿state,distance,pressure,max_utilization,overloaded_edges,moved_machines
+reference_before,6324.0,50.188789060531626,3.888888888888889,7,0
+reference_after_rerouting,6604.0,51.06078906053161,3.888888888888889,7,0
+reoptimized,6254.0,25.895670605001268,2.5555555555555554,6,4

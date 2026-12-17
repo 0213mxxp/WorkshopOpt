@@ -1,0 +1,36 @@
+{
+  "config": {
+    "size": 12,
+    "bottleneck": true,
+    "generation_seed": 42,
+    "algorithm": "nsga2",
+    "budget": 500,
+    "solver_seeds": [
+      7,
+      19,
+      31
+    ],
+    "limits": [
+      0,
+      2,
+      4,
+      null
+    ],
+    "changes": {
+      "flows": [
+        {
+          "source": "M07",
+          "target": "M08",
+          "demand": 40
+        }
+      ],
+      "locked_machines": [
+        "M01"
+      ]
+    }
+  },
+  "source_sha256": "0abec396685a6bbb6587e7aab1e17d6e5ba8af67cd6132cec2ddb65dad8805ce",
+  "engine_sha256": "911e2327b506fa9671d8613fed2256ffd489f13f1d17e006819ccd2ba80a4ef9",
+  "planning_source_sha256": "a4a68d65422e81bc8dc4d31fd57c774ff6db548e1900f25795e99afa3bd2848e",
+  "note": "Paired seeds and budgets; heuristic results need not be monotone in the relocation limit. K counts machines, not swaps."
+}

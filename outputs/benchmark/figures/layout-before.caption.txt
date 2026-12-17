@@ -1,0 +1,1 @@
+Initial assignment, alpha=0. Colors use the same 0-2 scale; utilization is a steady-flow proxy. Source: scenario.zip and result.json in the seed-0 12-machine bottleneck run.

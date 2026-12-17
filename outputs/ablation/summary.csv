@@ -1,0 +1,5 @@
+﻿,,,,,score,score,score,distance_gain_pct,distance_gain_pct,distance_gain_pct,pressure_gain_pct,pressure_gain_pct,pressure_gain_pct,hypervolume,hypervolume,hypervolume,elapsed_s,elapsed_s,elapsed_s
+,,,,,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count
+scenario,algorithm,population,mutation_rate,fixed_alpha,,,,,,,,,,,,,,,
+synthetic-12-bottleneck,nsga2,40,0.15,0,0.6099912816769364,0.03572801841787333,10,15.591397849462364,6.022340988917805,10,62.41034581515036,4.626517918866024,10,0.3648347064965818,0.032164304969025705,10,0.5174615600000834,0.09536352557205771,10
+synthetic-12-bottleneck,nsga2,40,0.15,joint,0.5916902960247392,0.03426325585995267,10,12.998102466793167,5.116763048709802,10,68.66383832825899,5.111914055247388,10,0.3845229874607356,0.04132771697362763,10,1.3827448600000936,0.1679039085886449,10

@@ -1,0 +1,958 @@
+{
+  "seed": 1014,
+  "scenario": {
+    "id": "synthetic-6-bottleneck",
+    "width": 30.0,
+    "height": 20.0,
+    "machines": [
+      {
+        "id": "M01",
+        "name": "设备 01",
+        "width": 4.0,
+        "height": 4.0
+      },
+      {
+        "id": "M02",
+        "name": "设备 02",
+        "width": 4.0,
+        "height": 4.0
+      },
+      {
+        "id": "M03",
+        "name": "设备 03",
+        "width": 5.0,
+        "height": 5.0
+      },
+      {
+        "id": "M04",
+        "name": "设备 04",
+        "width": 3.0,
+        "height": 5.0
+      },
+      {
+        "id": "M05",
+        "name": "设备 05",
+        "width": 3.0,
+        "height": 4.0
+      },
+      {
+        "id": "M06",
+        "name": "设备 06",
+        "width": 5.0,
+        "height": 3.0
+      }
+    ],
+    "slots": [
+      {
+        "id": "S01",
+        "x": 2.0,
+        "y": 2.0,
+        "width": 6.0,
+        "height": 6.0,
+        "access_node": "P01"
+      },
+      {
+        "id": "S02",
+        "x": 12.0,
+        "y": 2.0,
+        "width": 6.0,
+        "height": 6.0,
+        "access_node": "P02"
+      },
+      {
+        "id": "S03",
+        "x": 22.0,
+        "y": 2.0,
+        "width": 6.0,
+        "height": 6.0,
+        "access_node": "P03"
+      },
+      {
+        "id": "S04",
+        "x": 2.0,
+        "y": 12.0,
+        "width": 6.0,
+        "height": 6.0,
+        "access_node": "P04"
+      },
+      {
+        "id": "S05",
+        "x": 12.0,
+        "y": 12.0,
+        "width": 6.0,
+        "height": 6.0,
+        "access_node": "P05"
+      },
+      {
+        "id": "S06",
+        "x": 22.0,
+        "y": 12.0,
+        "width": 6.0,
+        "height": 6.0,
+        "access_node": "P06"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "J0_0",
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "id": "J0_1",
+        "x": 5.0,
+        "y": 0.0
+      },
+      {
+        "id": "J0_2",
+        "x": 10.0,
+        "y": 0.0
+      },
+      {
+        "id": "J0_3",
+        "x": 15.0,
+        "y": 0.0
+      },
+      {
+        "id": "J0_4",
+        "x": 20.0,
+        "y": 0.0
+      },
+      {
+        "id": "J0_5",
+        "x": 25.0,
+        "y": 0.0
+      },
+      {
+        "id": "J0_6",
+        "x": 30.0,
+        "y": 0.0
+      },
+      {
+        "id": "J1_0",
+        "x": 0.0,
+        "y": 10.0
+      },
+      {
+        "id": "J1_1",
+        "x": 5.0,
+        "y": 10.0
+      },
+      {
+        "id": "J1_2",
+        "x": 10.0,
+        "y": 10.0
+      },
+      {
+        "id": "J1_3",
+        "x": 15.0,
+        "y": 10.0
+      },
+      {
+        "id": "J1_4",
+        "x": 20.0,
+        "y": 10.0
+      },
+      {
+        "id": "J1_5",
+        "x": 25.0,
+        "y": 10.0
+      },
+      {
+        "id": "J1_6",
+        "x": 30.0,
+        "y": 10.0
+      },
+      {
+        "id": "J2_0",
+        "x": 0.0,
+        "y": 20.0
+      },
+      {
+        "id": "J2_1",
+        "x": 5.0,
+        "y": 20.0
+      },
+      {
+        "id": "J2_2",
+        "x": 10.0,
+        "y": 20.0
+      },
+      {
+        "id": "J2_3",
+        "x": 15.0,
+        "y": 20.0
+      },
+      {
+        "id": "J2_4",
+        "x": 20.0,
+        "y": 20.0
+      },
+      {
+        "id": "J2_5",
+        "x": 25.0,
+        "y": 20.0
+      },
+      {
+        "id": "J2_6",
+        "x": 30.0,
+        "y": 20.0
+      },
+      {
+        "id": "P01",
+        "x": 5.0,
+        "y": 2.0
+      },
+      {
+        "id": "P02",
+        "x": 15.0,
+        "y": 2.0
+      },
+      {
+        "id": "P03",
+        "x": 25.0,
+        "y": 2.0
+      },
+      {
+        "id": "P04",
+        "x": 5.0,
+        "y": 12.0
+      },
+      {
+        "id": "P05",
+        "x": 15.0,
+        "y": 12.0
+      },
+      {
+        "id": "P06",
+        "x": 25.0,
+        "y": 12.0
+      }
+    ],
+    "edges": [
+      {
+        "id": "H0_0",
+        "source": "J0_0",
+        "target": "J0_1",
+        "capacity": 100.0
+      },
+      {
+        "id": "H0_1",
+        "source": "J0_1",
+        "target": "J0_2",
+        "capacity": 100.0
+      },
+      {
+        "id": "H0_2",
+        "source": "J0_2",
+        "target": "J0_3",
+        "capacity": 18.0
+      },
+      {
+        "id": "H0_3",
+        "source": "J0_3",
+        "target": "J0_4",
+        "capacity": 18.0
+      },
+      {
+        "id": "H0_4",
+        "source": "J0_4",
+        "target": "J0_5",
+        "capacity": 100.0
+      },
+      {
+        "id": "H0_5",
+        "source": "J0_5",
+        "target": "J0_6",
+        "capacity": 100.0
+      },
+      {
+        "id": "H1_0",
+        "source": "J1_0",
+        "target": "J1_1",
+        "capacity": 100.0
+      },
+      {
+        "id": "H1_1",
+        "source": "J1_1",
+        "target": "J1_2",
+        "capacity": 100.0
+      },
+      {
+        "id": "H1_2",
+        "source": "J1_2",
+        "target": "J1_3",
+        "capacity": 18.0
+      },
+      {
+        "id": "H1_3",
+        "source": "J1_3",
+        "target": "J1_4",
+        "capacity": 18.0
+      },
+      {
+        "id": "H1_4",
+        "source": "J1_4",
+        "target": "J1_5",
+        "capacity": 100.0
+      },
+      {
+        "id": "H1_5",
+        "source": "J1_5",
+        "target": "J1_6",
+        "capacity": 100.0
+      },
+      {
+        "id": "H2_0",
+        "source": "J2_0",
+        "target": "J2_1",
+        "capacity": 100.0
+      },
+      {
+        "id": "H2_1",
+        "source": "J2_1",
+        "target": "J2_2",
+        "capacity": 100.0
+      },
+      {
+        "id": "H2_2",
+        "source": "J2_2",
+        "target": "J2_3",
+        "capacity": 18.0
+      },
+      {
+        "id": "H2_3",
+        "source": "J2_3",
+        "target": "J2_4",
+        "capacity": 18.0
+      },
+      {
+        "id": "H2_4",
+        "source": "J2_4",
+        "target": "J2_5",
+        "capacity": 100.0
+      },
+      {
+        "id": "H2_5",
+        "source": "J2_5",
+        "target": "J2_6",
+        "capacity": 100.0
+      },
+      {
+        "id": "V0_0",
+        "source": "J0_0",
+        "target": "J1_0",
+        "capacity": 80.0
+      },
+      {
+        "id": "V0_2",
+        "source": "J0_2",
+        "target": "J1_2",
+        "capacity": 14.0
+      },
+      {
+        "id": "V0_4",
+        "source": "J0_4",
+        "target": "J1_4",
+        "capacity": 80.0
+      },
+      {
+        "id": "V0_6",
+        "source": "J0_6",
+        "target": "J1_6",
+        "capacity": 80.0
+      },
+      {
+        "id": "V1_0",
+        "source": "J1_0",
+        "target": "J2_0",
+        "capacity": 80.0
+      },
+      {
+        "id": "V1_2",
+        "source": "J1_2",
+        "target": "J2_2",
+        "capacity": 14.0
+      },
+      {
+        "id": "V1_4",
+        "source": "J1_4",
+        "target": "J2_4",
+        "capacity": 80.0
+      },
+      {
+        "id": "V1_6",
+        "source": "J1_6",
+        "target": "J2_6",
+        "capacity": 80.0
+      },
+      {
+        "id": "A01",
+        "source": "J0_1",
+        "target": "P01",
+        "capacity": 100.0
+      },
+      {
+        "id": "A02",
+        "source": "J0_3",
+        "target": "P02",
+        "capacity": 100.0
+      },
+      {
+        "id": "A03",
+        "source": "J0_5",
+        "target": "P03",
+        "capacity": 100.0
+      },
+      {
+        "id": "A04",
+        "source": "J1_1",
+        "target": "P04",
+        "capacity": 100.0
+      },
+      {
+        "id": "A05",
+        "source": "J1_3",
+        "target": "P05",
+        "capacity": 100.0
+      },
+      {
+        "id": "A06",
+        "source": "J1_5",
+        "target": "P06",
+        "capacity": 100.0
+      }
+    ],
+    "flows": [
+      {
+        "source": "M01",
+        "target": "M02",
+        "demand": 10.0
+      },
+      {
+        "source": "M01",
+        "target": "M06",
+        "demand": 4.0
+      },
+      {
+        "source": "M02",
+        "target": "M03",
+        "demand": 19.0
+      },
+      {
+        "source": "M02",
+        "target": "M05",
+        "demand": 7.0
+      },
+      {
+        "source": "M03",
+        "target": "M04",
+        "demand": 12.0
+      },
+      {
+        "source": "M04",
+        "target": "M03",
+        "demand": 6.0
+      },
+      {
+        "source": "M04",
+        "target": "M05",
+        "demand": 20.0
+      },
+      {
+        "source": "M05",
+        "target": "M03",
+        "demand": 11.0
+      },
+      {
+        "source": "M05",
+        "target": "M06",
+        "demand": 18.0
+      },
+      {
+        "source": "M06",
+        "target": "M01",
+        "demand": 16.0
+      },
+      {
+        "source": "M06",
+        "target": "M02",
+        "demand": 7.0
+      }
+    ],
+    "initial_assignment": [
+      "M02",
+      "M06",
+      "M05",
+      "M03",
+      "M01",
+      "M04"
+    ],
+    "data_source": "synthetic",
+    "schema_version": "1.0",
+    "generator_seed": 1014
+  },
+  "input_sha256": "8cb32cc1372b8a8ec688bdf384132e1f66e20565b0df4a2fa06b4db6c4169c0b",
+  "genome": {
+    "order": [
+      1,
+      5,
+      4,
+      2,
+      0,
+      3
+    ],
+    "alpha_index": 0
+  },
+  "limit": 16,
+  "budget_per_probe": 150000,
+  "reason": "minimum",
+  "probes": [
+    {
+      "increment": 0,
+      "status": "proven_infeasible",
+      "reason": "exhausted",
+      "path_steps": 6138,
+      "trials": 129,
+      "path_counts": [
+        4,
+        1,
+        11,
+        11,
+        47,
+        43,
+        36,
+        38,
+        31,
+        47,
+        30
+      ]
+    },
+    {
+      "increment": 16,
+      "status": "capacity_met",
+      "reason": "witness",
+      "path_steps": 8684,
+      "trials": 11,
+      "path_counts": [
+        28,
+        28,
+        31,
+        30,
+        47,
+        43,
+        36,
+        38,
+        31,
+        47,
+        30
+      ]
+    },
+    {
+      "increment": 8,
+      "status": "proven_infeasible",
+      "reason": "exhausted",
+      "path_steps": 8684,
+      "trials": 7895,
+      "path_counts": [
+        28,
+        28,
+        31,
+        30,
+        47,
+        43,
+        36,
+        38,
+        31,
+        47,
+        30
+      ]
+    },
+    {
+      "increment": 12,
+      "status": "capacity_met",
+      "reason": "witness",
+      "path_steps": 8684,
+      "trials": 11,
+      "path_counts": [
+        28,
+        28,
+        31,
+        30,
+        47,
+        43,
+        36,
+        38,
+        31,
+        47,
+        30
+      ]
+    },
+    {
+      "increment": 10,
+      "status": "proven_infeasible",
+      "reason": "exhausted",
+      "path_steps": 8684,
+      "trials": 18775,
+      "path_counts": [
+        28,
+        28,
+        31,
+        30,
+        47,
+        43,
+        36,
+        38,
+        31,
+        47,
+        30
+      ]
+    },
+    {
+      "increment": 11,
+      "status": "capacity_met",
+      "reason": "witness",
+      "path_steps": 8684,
+      "trials": 14,
+      "path_counts": [
+        28,
+        28,
+        31,
+        30,
+        47,
+        43,
+        36,
+        38,
+        31,
+        47,
+        30
+      ]
+    }
+  ],
+  "infeasible_through": 10,
+  "feasible_at": 11,
+  "minimum": 11,
+  "solution": {
+    "genome": {
+      "order": [
+        1,
+        5,
+        4,
+        2,
+        0,
+        3
+      ],
+      "alpha_index": 0
+    },
+    "distance": 4070.0,
+    "pressure": 9.174755831644719,
+    "edge_loads": [
+      36.0,
+      7.0,
+      29.0,
+      28.0,
+      56.0,
+      0.0,
+      29.0,
+      39.0,
+      28.0,
+      26.0,
+      38.0,
+      0.0,
+      7.0,
+      7.0,
+      28.0,
+      28.0,
+      0.0,
+      0.0,
+      36.0,
+      22.0,
+      48.0,
+      0.0,
+      7.0,
+      21.0,
+      28.0,
+      0.0,
+      43.0,
+      45.0,
+      56.0,
+      48.0,
+      30.0,
+      38.0
+    ],
+    "max_utilization": 1.0,
+    "overloaded_edges": 0,
+    "excess_tasks": 0.0,
+    "routes": [
+      {
+        "source": "M04",
+        "target": "M05",
+        "demand": 20.0,
+        "nodes": [
+          "P06",
+          "J1_5",
+          "J1_4",
+          "J0_4",
+          "J0_5",
+          "P03"
+        ],
+        "edges": [
+          "A06",
+          "H1_4",
+          "V0_4",
+          "H0_4",
+          "A03"
+        ],
+        "distance": 24.0
+      },
+      {
+        "source": "M02",
+        "target": "M03",
+        "demand": 19.0,
+        "nodes": [
+          "P01",
+          "J0_1",
+          "J0_0",
+          "J1_0",
+          "J1_1",
+          "P04"
+        ],
+        "edges": [
+          "A01",
+          "H0_0",
+          "V0_0",
+          "H1_0",
+          "A04"
+        ],
+        "distance": 24.0
+      },
+      {
+        "source": "M05",
+        "target": "M06",
+        "demand": 18.0,
+        "nodes": [
+          "P03",
+          "J0_5",
+          "J0_4",
+          "J0_3",
+          "P02"
+        ],
+        "edges": [
+          "A03",
+          "H0_4",
+          "H0_3",
+          "A02"
+        ],
+        "distance": 14.0
+      },
+      {
+        "source": "M06",
+        "target": "M01",
+        "demand": 16.0,
+        "nodes": [
+          "P02",
+          "J0_3",
+          "J0_2",
+          "J1_2",
+          "J1_3",
+          "P05"
+        ],
+        "edges": [
+          "A02",
+          "H0_2",
+          "V0_2",
+          "H1_2",
+          "A05"
+        ],
+        "distance": 24.0
+      },
+      {
+        "source": "M03",
+        "target": "M04",
+        "demand": 12.0,
+        "nodes": [
+          "P04",
+          "J1_1",
+          "J1_2",
+          "J1_3",
+          "J1_4",
+          "J1_5",
+          "P06"
+        ],
+        "edges": [
+          "A04",
+          "H1_1",
+          "H1_2",
+          "H1_3",
+          "H1_4",
+          "A06"
+        ],
+        "distance": 24.0
+      },
+      {
+        "source": "M05",
+        "target": "M03",
+        "demand": 11.0,
+        "nodes": [
+          "P03",
+          "J0_5",
+          "J0_4",
+          "J1_4",
+          "J2_4",
+          "J2_3",
+          "J2_2",
+          "J1_2",
+          "J1_1",
+          "P04"
+        ],
+        "edges": [
+          "A03",
+          "H0_4",
+          "V0_4",
+          "V1_4",
+          "H2_3",
+          "H2_2",
+          "V1_2",
+          "H1_1",
+          "A04"
+        ],
+        "distance": 54.0
+      },
+      {
+        "source": "M01",
+        "target": "M02",
+        "demand": 10.0,
+        "nodes": [
+          "P05",
+          "J1_3",
+          "J1_4",
+          "J2_4",
+          "J2_3",
+          "J2_2",
+          "J1_2",
+          "J1_1",
+          "J1_0",
+          "J0_0",
+          "J0_1",
+          "P01"
+        ],
+        "edges": [
+          "A05",
+          "H1_3",
+          "V1_4",
+          "H2_3",
+          "H2_2",
+          "V1_2",
+          "H1_1",
+          "H1_0",
+          "V0_0",
+          "H0_0",
+          "A01"
+        ],
+        "distance": 64.0
+      },
+      {
+        "source": "M02",
+        "target": "M05",
+        "demand": 7.0,
+        "nodes": [
+          "P01",
+          "J0_1",
+          "J0_0",
+          "J1_0",
+          "J2_0",
+          "J2_1",
+          "J2_2",
+          "J2_3",
+          "J2_4",
+          "J1_4",
+          "J0_4",
+          "J0_5",
+          "P03"
+        ],
+        "edges": [
+          "A01",
+          "H0_0",
+          "V0_0",
+          "V1_0",
+          "H2_0",
+          "H2_1",
+          "H2_2",
+          "H2_3",
+          "V1_4",
+          "V0_4",
+          "H0_4",
+          "A03"
+        ],
+        "distance": 74.0
+      },
+      {
+        "source": "M06",
+        "target": "M02",
+        "demand": 7.0,
+        "nodes": [
+          "P02",
+          "J0_3",
+          "J0_2",
+          "J0_1",
+          "P01"
+        ],
+        "edges": [
+          "A02",
+          "H0_2",
+          "H0_1",
+          "A01"
+        ],
+        "distance": 14.0
+      },
+      {
+        "source": "M04",
+        "target": "M03",
+        "demand": 6.0,
+        "nodes": [
+          "P06",
+          "J1_5",
+          "J1_4",
+          "J0_4",
+          "J0_3",
+          "J0_2",
+          "J1_2",
+          "J1_1",
+          "P04"
+        ],
+        "edges": [
+          "A06",
+          "H1_4",
+          "V0_4",
+          "H0_3",
+          "H0_2",
+          "V0_2",
+          "H1_1",
+          "A04"
+        ],
+        "distance": 44.0
+      },
+      {
+        "source": "M01",
+        "target": "M06",
+        "demand": 4.0,
+        "nodes": [
+          "P05",
+          "J1_3",
+          "J1_4",
+          "J0_4",
+          "J0_3",
+          "P02"
+        ],
+        "edges": [
+          "A05",
+          "H1_3",
+          "V0_4",
+          "H0_3",
+          "A02"
+        ],
+        "distance": 24.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "downloads": {
+    "bottleneck": {
+      "valid": true,
+      "status": "budget_exhausted",
+      "attempts": 100,
+      "changed_routes": 3,
+      "feasibility": "proven_infeasible",
+      "peak_floor": 1.6805555555555556,
+      "excess_floor": 90.0,
+      "engine_matches": true,
+      "reroute_source_matches": true
+    },
+    "normal": {
+      "valid": true,
+      "status": "capacity_met",
+      "attempts": 44,
+      "changed_routes": 2,
+      "feasibility": "capacity_met",
+      "peak_floor": 0.72,
+      "excess_floor": 0.0,
+      "engine_matches": true,
+      "reroute_source_matches": true
+    }
+  },
+  "invalidation": true,
+  "paired_chart": true,
+  "page_errors": [],
+  "mobile_overflow": false,
+  "passed": true
+}

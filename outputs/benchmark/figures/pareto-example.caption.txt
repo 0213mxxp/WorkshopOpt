@@ -1,0 +1,1 @@
+NSGA-II, seed 0, 12-machine synthetic bottleneck scenario. Dotted line is a visual aid only, not interpolation of feasible layouts or a global Pareto proof. Source: selected run result.json.

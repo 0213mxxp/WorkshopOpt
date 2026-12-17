@@ -1,0 +1,67 @@
+{
+  "planning_schema_version": "1.0",
+  "created_at": "2026-11-12T12:31:56.297720+08:00",
+  "source_sha256": "0abec396685a6bbb6587e7aab1e17d6e5ba8af67cd6132cec2ddb65dad8805ce",
+  "changed_sha256": "bbb8722413e19b7faa6e80c115cf3bdf3c5afe5c8fc7e2d70bdb329655454737",
+  "engine_sha256": "911e2327b506fa9671d8613fed2256ffd489f13f1d17e006819ccd2ba80a4ef9",
+  "planning_source_sha256": "a4a68d65422e81bc8dc4d31fd57c774ff6db548e1900f25795e99afa3bd2848e",
+  "software": {
+    "python": "3.11.5",
+    "workshop-opt": "0.3.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "matplotlib": "3.10.8",
+    "streamlit": "1.58.0",
+    "plotly": "7.1.0"
+  },
+  "request": {
+    "flows": [
+      {
+        "source": "M07",
+        "target": "M08",
+        "demand": 40.0
+      }
+    ],
+    "capacities": [],
+    "closed_edges": [],
+    "locked_machines": [
+      "M01"
+    ],
+    "max_moves": 4,
+    "reference_order": [
+      "M06",
+      "M01",
+      "M10",
+      "M09",
+      "M07",
+      "M08",
+      "M02",
+      "M12",
+      "M11",
+      "M05",
+      "M04",
+      "M03"
+    ],
+    "reference_alpha": 0
+  },
+  "assumptions": [
+    "Synthetic inputs remain synthetic; user edits do not imply factory deployment.",
+    "Relocation is the number of machines changing their reference slots, not the number of swaps or monetary cost.",
+    "Reference layouts are rerouted under the changed demands/capacities; this is not the fixed-route pressure projection.",
+    "Hard constraints apply to every evaluated genome; the search is heuristic and does not prove a global optimum.",
+    "Positive-demand inputs require all candidate slots to be connected, including unused transport pairs."
+  ],
+  "file_sha256": {
+    "scenario.zip": "47ac1a1aca33de847267bc0c7b1e608a7f91b9b98dfcdd4ff849304d6f854b10",
+    "result.json": "35a555857e642648fbff8197a6cc323bb3b2dd32353e88f4b9bb6bb8b321023c",
+    "layout.csv": "1546617817575155ffe5c2727a7de0ff8ba687845e7f22e556845a4e409a0b42",
+    "routes.json": "756958e540adb220100446a549cf8bb868b38617df79905d9b0f25638f15bfb0",
+    "metrics.csv": "9cfe7d91191ea07429ad9f322fe14c167a5aaac389ea1ecace639d717152a84b",
+    "history.csv": "d9cbd31f7822e46e552ac9af80c3b74124e782a17ad341b1485a0188adfe4a02",
+    "metadata.json": "35ed0440086e8c9a873d2efad7d0d8933ceac517aa83e76f44e03eac5d8e5b11",
+    "source.zip": "6eb1f93bae6d37a11caa0937a79fcad3b1501fdb7ccbc3ddbce1a5e1185efda6",
+    "changes.json": "709c84f3e91228c7b086d996746d0eb6e63c8ed4724de8e18c0ce860f06999f3",
+    "comparison.csv": "f43b10b40f15b535949a9c41f17eef7a75f77de5d5e3708ff60bcaac73c54b92",
+    "moves.csv": "099675a93d50ad54b8bd585d5e78e3549690922643ba357b70cea36755b63337"
+  }
+}

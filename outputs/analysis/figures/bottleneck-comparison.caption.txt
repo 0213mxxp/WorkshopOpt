@@ -1,0 +1,1 @@
+Synthetic deterministic example. Top eight edges by maximum utilization across initial and selected layouts. Both use identical physical capacities and original demand; scaling is not applied in this panel. One solution, no error bars. Source: ../bottleneck-comparison.csv, ../scenario.zip and ../analysis.json. Capacity pressure is not queue waiting time.

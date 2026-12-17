@@ -1,0 +1,5 @@
+﻿strategy,moved_machines,distance,pressure,max_utilization,overloaded_edges,excess_tasks,changed_routes,attempts,status
+fixed_original_routes,0,6604.0,51.06078906053161,3.888888888888889,7,156.0,0,0,overloaded
+fixed_rerouted,0,8384.0,30.182062991307642,2.111111111111111,8,90.0,3,100,budget_exhausted
+relocated_original_routes,2,6684.0,25.482696793902758,2.1666666666666665,6,78.0,0,0,overloaded
+relocated_rerouted,2,7164.0,23.269376423532385,1.7777777777777777,8,58.0,1,48,no_local_improvement

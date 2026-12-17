@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-11-12T12:31:56.187684+08:00",
+  "scenario_id": "synthetic-12-bottleneck",
+  "input_sha256": "bbb8722413e19b7faa6e80c115cf3bdf3c5afe5c8fc7e2d70bdb329655454737",
+  "engine_sha256": "911e2327b506fa9671d8613fed2256ffd489f13f1d17e006819ccd2ba80a4ef9",
+  "data_source": "synthetic",
+  "software": {
+    "python": "3.11.5",
+    "workshop-opt": "0.3.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "matplotlib": "3.10.8",
+    "streamlit": "1.58.0",
+    "plotly": "7.1.0"
+  },
+  "algorithm": "nsga2",
+  "seed": 19,
+  "budget": 500,
+  "config": {
+    "population": 40,
+    "mutation_rate": 0.15,
+    "weight": 0.5,
+    "fixed_alpha": null
+  },
+  "objective_definitions": {
+    "distance": "sum(tasks_per_hour * path_length_m)",
+    "pressure": "sum((bidirectional_load / capacity)^2)"
+  },
+  "file_sha256": {
+    "scenario.zip": "47ac1a1aca33de847267bc0c7b1e608a7f91b9b98dfcdd4ff849304d6f854b10",
+    "result.json": "35a555857e642648fbff8197a6cc323bb3b2dd32353e88f4b9bb6bb8b321023c",
+    "layout.csv": "1546617817575155ffe5c2727a7de0ff8ba687845e7f22e556845a4e409a0b42",
+    "routes.json": "756958e540adb220100446a549cf8bb868b38617df79905d9b0f25638f15bfb0",
+    "metrics.csv": "9cfe7d91191ea07429ad9f322fe14c167a5aaac389ea1ecace639d717152a84b",
+    "history.csv": "d9cbd31f7822e46e552ac9af80c3b74124e782a17ad341b1485a0188adfe4a02"
+  }
+}

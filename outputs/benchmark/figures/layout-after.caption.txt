@@ -1,0 +1,1 @@
+NSGA-II scalar representative, seed 0, 1000 evaluations, w=0.5. Not a physical AGV simulation. Colors use the same 0-2 scale; utilization is a steady-flow proxy. Source: scenario.zip and result.json in the seed-0 12-machine bottleneck run.

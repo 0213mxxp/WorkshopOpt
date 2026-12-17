@@ -1,0 +1,16 @@
+{
+  "config": {
+    "kind": "benchmark",
+    "seeds": [
+      7,
+      19
+    ],
+    "budget": 300,
+    "generation_seed": 101,
+    "sizes": [
+      6,
+      12
+    ]
+  },
+  "engine_sha256": "911e2327b506fa9671d8613fed2256ffd489f13f1d17e006819ccd2ba80a4ef9"
+}

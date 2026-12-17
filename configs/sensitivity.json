@@ -1,0 +1,12 @@
+{
+  "kind": "sensitivity",
+  "budget": 1000,
+  "generation_seed": 42,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

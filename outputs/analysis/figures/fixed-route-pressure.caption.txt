@@ -1,0 +1,1 @@
+Same selected layout and OD paths in every cell; no new optimization or rerouting. Values are analytic steady-flow utilization under uniform demand/capacity scaling. Outlined cell is the exported parameter combination. The discrete grid does not imply interpolated feasible layouts. Source: ../pressure-sweep.csv and ../analysis.json.

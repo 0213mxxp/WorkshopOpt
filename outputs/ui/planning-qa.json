@@ -1,0 +1,18 @@
+{
+  "version": "0.3.0",
+  "engine_sha256": "911e2327b506fa9671d8613fed2256ffd489f13f1d17e006819ccd2ba80a4ef9",
+  "planning_source_sha256": "a4a68d65422e81bc8dc4d31fd57c774ff6db548e1900f25795e99afa3bd2848e",
+  "demand_table_edited": true,
+  "capacity_table_edited": true,
+  "channel_closure_verified": true,
+  "locked_machine_verified": true,
+  "relocation_limit_verified": true,
+  "request_change_invalidates_result": true,
+  "zero_moves_history_verified": true,
+  "study_report_visible": true,
+  "relocation_chart_all_limits_verified": true,
+  "page_errors": [],
+  "horizontal_overflow_mobile": false,
+  "recording": "outputs/ui/replanning-demo.mp4",
+  "passed": true
+}

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.superpowers/
+.streamlit/secrets.toml
+node_modules/
+docs/source-review/*-extracted.md
+docs/source-review/paper-page-01.png
+outputs/ui/browser-profile/
+dist/
+outputs/*/runs/
+outputs/ui/video/
+
+# Complete experiment records are committed in their validated archives.
+outputs/**/runs/

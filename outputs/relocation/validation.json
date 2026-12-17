@@ -1,0 +1,7 @@
+{
+  "valid": true,
+  "plans": 12,
+  "all_histories_constrained": true,
+  "engine_sha256": "911e2327b506fa9671d8613fed2256ffd489f13f1d17e006819ccd2ba80a4ef9",
+  "planning_source_sha256": "a4a68d65422e81bc8dc4d31fd57c774ff6db548e1900f25795e99afa3bd2848e"
+}

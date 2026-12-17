@@ -1,0 +1,58 @@
+{
+  "data_source": "synthetic",
+  "paired": {
+    "pairs": 180,
+    "initially_overloaded": 117,
+    "improved": 117,
+    "repaired": 27,
+    "proven_infeasible": 87,
+    "undetermined": 3,
+    "at_positive_floor": 8,
+    "median_excess_change_pct": -42.85714285714286,
+    "median_distance_change_pct": 10.78775715002509,
+    "longer_routes": 109,
+    "more_overloaded_edges": 41
+  },
+  "seed_range": [
+    1001,
+    1030
+  ],
+  "by_capacity": {
+    "normal": {
+      "pairs": 90,
+      "initially_overloaded": 27,
+      "improved": 27,
+      "repaired": 27,
+      "proven_infeasible": 0,
+      "undetermined": 0,
+      "at_positive_floor": 0,
+      "median_excess_change_pct": -100.0,
+      "median_distance_change_pct": 1.4873254009311943,
+      "longer_routes": 19,
+      "more_overloaded_edges": 0
+    },
+    "bottleneck": {
+      "pairs": 90,
+      "initially_overloaded": 90,
+      "improved": 90,
+      "repaired": 0,
+      "proven_infeasible": 87,
+      "undetermined": 3,
+      "at_positive_floor": 8,
+      "median_excess_change_pct": -36.41066045491916,
+      "median_distance_change_pct": 17.238283910109576,
+      "longer_routes": 90,
+      "more_overloaded_edges": 41
+    }
+  },
+  "input_sha256": "bbb8722413e19b7faa6e80c115cf3bdf3c5afe5c8fc7e2d70bdb329655454737",
+  "engine_sha256": "911e2327b506fa9671d8613fed2256ffd489f13f1d17e006819ccd2ba80a4ef9",
+  "reroute_sha256": "5f8ce4b7d6cf9138771f7a2aa3328991ccfdcf349d5334b0677f161546153916",
+  "planning_seed": 7,
+  "planning_budget": 500,
+  "reroute_budget": 100,
+  "synthetic_seed": 42,
+  "cases": 6,
+  "successful_repairs": 1,
+  "already_within_capacity": 2
+}

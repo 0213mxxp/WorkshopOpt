@@ -1,0 +1,6 @@
+﻿machine_id,from_slot,to_slot
+M08,S06,S09
+M09,S04,S03
+M10,S03,S04
+M11,S09,S08
+M12,S08,S06

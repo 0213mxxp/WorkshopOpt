@@ -1,0 +1,30 @@
+{
+  "size": 12,
+  "bottleneck": true,
+  "generation_seed": 42,
+  "algorithm": "nsga2",
+  "budget": 500,
+  "solver_seeds": [
+    7,
+    19,
+    31
+  ],
+  "limits": [
+    0,
+    2,
+    4,
+    null
+  ],
+  "changes": {
+    "flows": [
+      {
+        "source": "M07",
+        "target": "M08",
+        "demand": 40
+      }
+    ],
+    "locked_machines": [
+      "M01"
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+One explicitly selected seed (0), 12-machine bottleneck scenario, 1000 evaluations. Curves are representative trajectories, not cross-seed averages or uncertainty bands. Source: runs/<run_id>/history.csv; run_id resolved through raw.csv.

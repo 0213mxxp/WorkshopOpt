@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.zip binary
+*.mp4 binary
+*.webm binary
+
+# Preserve exact bytes of the checksummed demo export across Git checkouts.
+outputs/demo/** -text
+*.bat text eol=crlf
+
+# Generated CSV/SVG exports may contain renderer whitespace; preserve their bytes.
+outputs/** -text -whitespace

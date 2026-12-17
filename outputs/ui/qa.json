@@ -1,0 +1,14 @@
+{
+  "page_errors": [],
+  "horizontal_overflow_mobile": false,
+  "downloaded_bundle": true,
+  "analysis_downloaded": true,
+  "analysis_projection_checked": true,
+  "scenario_multiplier_reset": true,
+  "custom_zero_network_verified": true,
+  "invalid_upload_recovered": true,
+  "scenario_result_reset": true,
+  "recording": "outputs/ui/demo.mp4",
+  "version": "0.3.0",
+  "engine_sha256": "911e2327b506fa9671d8613fed2256ffd489f13f1d17e006819ccd2ba80a4ef9"
+}
